@@ -1,0 +1,151 @@
+---
+layout: default
+title: Home
+description: Personalized nutrition counseling — virtual and in-person. Evidence-based, sustainable, no fad diets.
+---
+
+<!-- ============ HERO ============ -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">{{ site.provider.name }}, {{ site.provider.credentials }}</p>
+      <h1>Feel good about food again.</h1>
+      <p class="lead">One-on-one nutrition counseling for people who are done with fad diets — personalized, evidence-based support that fits your real life. Virtual and in-person.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ '/scheduling/' | relative_url }}">Book a Free Discovery Call</a>
+        <a class="btn btn-secondary" href="{{ '/services/' | relative_url }}">Explore Services</a>
+      </div>
+    </div>
+    <img class="hero-photo" src="{{ '/assets/img/maggie.jpg' | relative_url }}" alt="{{ site.provider.name }}, {{ site.provider.credentials_long }}">
+  </div>
+</div>
+
+<!-- ============ PAIN POINTS ============ -->
+<section class="pain-strip">
+  <div class="wrap">
+    <h2>Sound familiar?</h2>
+    <ul>
+      <li>Tired of restrictive diets that never stick</li>
+      <li>Managing a new diagnosis and unsure what to eat</li>
+      <li>Overwhelmed by conflicting nutrition advice online</li>
+      <li>Ready for a plan built around <em>your</em> life, not a template</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="section-intro">Getting started is simple — and the first conversation is free.</p>
+    <div class="grid-3" style="margin-top: 32px;">
+      <div class="card">
+        <span class="step-num">1</span>
+        <h3>Book a discovery call</h3>
+        <p>A free 15-minute call to talk about your goals and make sure we're a great fit. No pressure, no commitment.</p>
+      </div>
+      <div class="card">
+        <span class="step-num">2</span>
+        <h3>Get your personalized plan</h3>
+        <p>A full assessment and a realistic, sustainable nutrition plan built around your health history, preferences, and schedule.</p>
+      </div>
+      <div class="card">
+        <span class="step-num">3</span>
+        <h3>Ongoing support, real results</h3>
+        <p>Regular follow-ups, adjustments as life happens, and support between sessions — so changes actually last.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES PREVIEW ============ -->
+<section style="padding-top: 0;">
+  <div class="wrap">
+    <h2>How we can work together</h2>
+    <div class="grid-3" style="margin-top: 32px;">
+      <div class="card">
+        <h3>Initial Consultation</h3>
+        <p>A comprehensive 75-minute session: full nutrition assessment, health history review, and your personalized plan.</p>
+        <a class="card-link" href="{{ '/services/' | relative_url }}">Learn more →</a>
+      </div>
+      <div class="card">
+        <h3>3-Month Program</h3>
+        <p>The deepest level of support — biweekly sessions, meal guidance, and messaging access between visits. Most popular.</p>
+        <a class="card-link" href="{{ '/services/' | relative_url }}">Learn more →</a>
+      </div>
+      <div class="card">
+        <h3>Follow-Up Sessions</h3>
+        <p>Ongoing 45-minute check-ins to fine-tune your plan, troubleshoot, and keep momentum going.</p>
+        <a class="card-link" href="{{ '/services/' | relative_url }}">Learn more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MEET THE PROVIDER ============ -->
+<section style="padding-top: 0;">
+  <div class="wrap">
+    <div class="grid-2" style="align-items: center;">
+      <img class="hero-photo" style="max-width: 380px; aspect-ratio: 1;" src="{{ '/assets/img/maggie-casual.jpg' | relative_url }}" alt="{{ site.provider.name }}">
+      <div>
+        <h2>Hi, I'm {{ site.provider.name | split: ' ' | first }}.</h2>
+        <p>I'm a {{ site.provider.credentials_long }} ({{ site.provider.credentials }}) who believes nutrition should make your life bigger, not smaller. No food rules, no guilt — just science-backed guidance tailored to you.</p>
+        <p>I specialize in women's health, digestive wellness, and helping people rebuild a healthy relationship with food.</p>
+        <a class="btn btn-secondary" href="{{ '/provider/' | relative_url }}">More about me</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section style="padding-top: 0;">
+  <div class="wrap">
+    <h2>What clients say</h2>
+    <div class="grid-3" style="margin-top: 32px;">
+      <div class="testimonial">
+        <p>"For the first time in my life I'm not on a diet — and I've never felt better. [Placeholder testimonial.]"</p>
+        <cite>— Sarah K.</cite>
+      </div>
+      <div class="testimonial">
+        <p>"She helped me manage my IBS without cutting out everything I love. Life-changing. [Placeholder testimonial.]"</p>
+        <cite>— Maria T.</cite>
+      </div>
+      <div class="testimonial">
+        <p>"Practical, kind, and zero judgment. I actually look forward to our sessions. [Placeholder testimonial.]"</p>
+        <cite>— Jen R.</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ SNIPPET ============ -->
+<section style="padding-top: 0;">
+  <div class="wrap" style="max-width: 760px;">
+    <h2>Common questions</h2>
+    <div style="margin-top: 24px;">
+      <details class="faq">
+        <summary>Do you take insurance?</summary>
+        <p>[Edit this] I'm in-network with several major insurers, and I provide superbills for out-of-network reimbursement. HSA/FSA cards accepted. Details on the <a href="{{ '/services/' | relative_url }}">Services page</a>.</p>
+      </details>
+      <details class="faq">
+        <summary>Are sessions virtual or in-person?</summary>
+        <p>[Edit this] Both! Virtual sessions are available anywhere in [state(s) of licensure], and in-person visits at my [city] office.</p>
+      </details>
+      <details class="faq">
+        <summary>What conditions do you work with?</summary>
+        <p>[Edit this] PCOS, IBS and digestive health, prediabetes and diabetes, heart health, prenatal and postpartum nutrition, disordered eating recovery, and general wellness.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section style="padding-top: 0;">
+  <div class="wrap">
+    <div class="cta-banner">
+      <h2>Ready to get started?</h2>
+      <p>Your first step is a free, no-pressure 15-minute discovery call. Let's talk about your goals.</p>
+      <a class="btn btn-primary" href="{{ '/scheduling/' | relative_url }}">Book Your Free Call</a>
+    </div>
+  </div>
+</section>

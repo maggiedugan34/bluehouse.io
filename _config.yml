@@ -1,0 +1,26 @@
+# Site settings — edit these to personalize the whole site in one place
+title: "Blue House Nutrition"
+tagline: "Personalized nutrition for real life"
+description: "One-on-one nutrition counseling — virtual and in-person. Evidence-based, sustainable, no fad diets."
+url: "https://maggiedugan34.github.io"
+baseurl: "/bluehouse.io" # repo name — required so CSS and links resolve on GitHub Pages
+
+# Provider info — used across pages
+provider:
+  name: "Maggie Dugan"
+  credentials: "MS, RDN, LDN"
+  credentials_long: "Registered Dietitian Nutritionist"
+  email: "hello@example.com"
+  phone: "(555) 555-5555"
+  location: "Austin, TX &middot; Virtual visits available"
+  instagram: "https://instagram.com/yourhandle"
+
+# Booking — swap in the real scheduler link (Calendly, Acuity, Practice Better, Healthie…)
+booking_url: "https://calendly.com/your-link"
+
+markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

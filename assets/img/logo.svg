@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 150" role="img" aria-label="Blue House Nutrition logo">
+  <!-- Recreated brand mark: navy arch doorway, sage sprig, gold sun -->
+  <!-- Arch outline -->
+  <path d="M27 128 V62 A33 33 0 0 1 93 62 V128" fill="none" stroke="#223b5e" stroke-width="2.5"/>
+  <!-- Thick navy left side of arch -->
+  <path d="M27 128 V62 A33 33 0 0 1 60 29 C48 36 39 47 39 64 V128 Z" fill="#223b5e"/>
+  <!-- Steps -->
+  <rect x="20" y="128" width="80" height="4" fill="none" stroke="#7d8b6f" stroke-width="1.8"/>
+  <rect x="13" y="134" width="94" height="4" fill="none" stroke="#7d8b6f" stroke-width="1.8"/>
+  <!-- Gold sun -->
+  <circle cx="78" cy="54" r="6" fill="#c08f2f"/>
+  <!-- Sprig -->
+  <path d="M58 126 C56 100 51 72 64 46" fill="none" stroke="#7d8b6f" stroke-width="1.8"/>
+  <g fill="#94a389">
+    <ellipse cx="50" cy="104" rx="8.5" ry="3.6" transform="rotate(-38 50 104)"/>
+    <ellipse cx="61" cy="94" rx="8.5" ry="3.6" transform="rotate(28 61 94)"/>
+    <ellipse cx="47" cy="84" rx="8.5" ry="3.6" transform="rotate(-44 47 84)"/>
+    <ellipse cx="61" cy="72" rx="8.5" ry="3.6" transform="rotate(24 61 72)"/>
+    <ellipse cx="49" cy="60" rx="8" ry="3.4" transform="rotate(-50 49 60)"/>
+    <ellipse cx="66" cy="52" rx="7.5" ry="3.2" transform="rotate(18 66 52)"/>
+  </g>
+</svg>
