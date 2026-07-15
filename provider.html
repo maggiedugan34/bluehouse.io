@@ -1,10 +1,9 @@
 ---
 layout: default
 title: Meet Your Nutritionist
-description: Meet Maggie Dugan, MS, RDN — Registered Dietitian Nutritionist. Credentials, philosophy of care, and specialties.
+description: Meet {{ site.provider.name }}, {{ site.provider.credentials }} — Registered Dietitian Nutritionist. Credentials, philosophy of care, and specialties.
 permalink: /provider/
 ---
-
 <section>
   <div class="wrap provider-hero">
     <img class="provider-photo" src="{{ '/assets/img/maggie.jpg' | relative_url }}" alt="{{ site.provider.name }}, {{ site.provider.credentials_long }}">
@@ -13,13 +12,19 @@ permalink: /provider/
       <p class="section-intro" style="margin-top: 8px;">{{ site.provider.credentials_long }}</p>
 
       <h2 style="margin-top: 36px;">My story</h2>
-      <p>[Edit this — written in first person, 2–3 short paragraphs] I became a dietitian because I watched too many people I love fight with food their whole lives — cycling through diets that promised everything and delivered shame. I knew there had to be a better way, and the science agrees.</p>
-      <p>My approach is simple: no food rules, no guilt, no one-size-fits-all meal plans. We start with where you are — your health history, your schedule, your culture, the foods you love — and build from there. Small, sustainable changes beat dramatic overhauls every time.</p>
-      <p>Sessions with me feel like talking with a knowledgeable friend, not sitting through a lecture. You bring the goals; I bring the science and the roadmap.</p>
+      <p>Hi, I'm {{ site.provider.name | split: ' ' | first }}! I've always been fascinated by food — from the farms and traditions that bring it to our tables to the remarkable ways it supports our health.</p>
+      <p>That curiosity eventually led me to earn my Master's degree in Dietetics from the University of Vermont, but it has never stopped there. I'm continually learning because nutrition science is always evolving, and I believe my clients deserve care that is both evidence-based and deeply personalized.</p>
+      <p>One of the greatest privileges of my work is helping people better understand their bodies. There's something incredibly rewarding about watching someone move from feeling overwhelmed and discouraged to feeling confident in the choices they make every day.</p>
+      <p>Outside of work, you'll usually find me strength training, playing basketball, spending time outdoors, or chasing after my energetic border collie mix. Those moments remind me that health isn't about perfection — it's about having the energy, strength, and freedom to fully enjoy your life.</p>
+
+      <h2 style="margin-top: 36px;">My approach</h2>
+      <p>No two people are the same, so I don't believe nutrition care should be either. Whether you're managing a medical condition, navigating hormonal changes, improving metabolic health, building strength, or simply looking to feel your best, we'll create a plan that fits your goals, your lifestyle, and the season of life you're in.</p>
+      <p>I believe the best nutrition care is collaborative. I'll take the time to listen, answer your questions, review the evidence, and explain the "why" behind my recommendations so you feel informed and confident — not overwhelmed.</p>
+      <p>Together, we'll focus on practical, sustainable strategies that support your health while still leaving room for the foods, traditions, and moments that make life enjoyable. Because nutrition should enrich your life, not become another source of stress.</p>
 
       <h2 style="margin-top: 36px;">Credentials &amp; training</h2>
       <ul class="creds-list">
-        <li><strong>M.S. in Nutrition Science</strong> — [University name]</li>
+        <li><strong>M.S. in Dietetics</strong> — University of Vermont</li>
         <li><strong>Registered Dietitian Nutritionist (RDN)</strong> — Commission on Dietetic Registration</li>
         <li><strong>Licensed Dietitian/Nutritionist (LDN)</strong> — [State]</li>
         <li><strong>[Certification]</strong> — e.g., Certified LEAP Therapist, CDCES, Sports Dietetics (CSSD)</li>
@@ -30,20 +35,20 @@ permalink: /provider/
       <h2 style="margin-top: 36px;">What I specialize in</h2>
       <div class="chips">
         <span class="chip">PCOS &amp; hormonal health</span>
-        <span class="chip">IBS &amp; digestive health</span>
+        <span class="chip">Thyroid conditions</span>
+        <span class="chip">Perimenopause &amp; menopause</span>
+        <span class="chip">HRT &amp; TRT</span>
+        <span class="chip">GLP-1 medication support</span>
         <span class="chip">Prediabetes &amp; diabetes</span>
-        <span class="chip">Prenatal &amp; postpartum</span>
-        <span class="chip">Disordered eating recovery</span>
+        <span class="chip">Insulin resistance &amp; metabolic health</span>
+        <span class="chip">Heart health &amp; cholesterol</span>
+        <span class="chip">Strength &amp; body composition</span>
         <span class="chip">General wellness</span>
       </div>
       <p style="margin-top: 16px;"><a href="{{ '/services/' | relative_url }}">See how we can work together →</a></p>
-
-      <h2 style="margin-top: 36px;">When I'm not working</h2>
-      <p>[Edit this — a few humanizing lines] You'll find me at the farmers market on Saturday mornings, hiking with my rescue dog Beans, or perfecting my sourdough (year four; still humbling). Yes, I eat dessert. Often.</p>
     </div>
   </div>
 </section>
-
 <!-- CTA -->
 <section style="padding-top: 0;">
   <div class="wrap">
